@@ -1,27 +1,17 @@
-# Xin chào, mình là Quang Trại 👋
+### WELCOME TO MY PAGE 👋👋👋
 
-Tập trung vào **AI/ML, Data Engineering và Full-stack Development**.
-Quan tâm đến việc đưa các hệ thống từ ý tưởng đến triển khai thực tế, xuyên suốt từ dữ liệu và mô hình đến sản phẩm.
+My name is Ngo Quang Trai. I focus on AI/ML, Data Engineering and Full-stack Development, with an interest in building practical systems from data and models to deployable products.<br>
 
-## Core Tech Stack
+## 📫 How to reach me
 
-Danh sách công nghệ cụ thể chưa được khai báo trong hồ sơ hiện tại; mình sẽ bổ sung khi có thông tin đã xác nhận.
+[![GitHub](https://i.stack.imgur.com/tskMh.png) GitHub](https://github.com/ngoquangtrai1903-source)
 
-- **Languages:** Chưa có thông tin được xác nhận
-- **AI/ML & Vision:** Chưa có thông tin được xác nhận
-- **Data & Backend:** Chưa có thông tin được xác nhận
-- **Frontend & Cloud:** Chưa có thông tin được xác nhận
+## 🎯 My Focus
 
-## Featured Projects
+- AI/ML and data-driven applications
+- Data Engineering and backend systems
+- Full-stack development and practical deployment
 
-Repo hiện chưa có dự án hoặc liên kết project được liệt kê, nên mình chưa đưa vào bảng để tránh ghi sai thông tin.
+## 📌 Featured Projects
 
-## Engineering Mindset & Current Focus
-
-- Ưu tiên quy trình có thể tái lập và kết quả dễ kiểm chứng.
-- Xem chất lượng dữ liệu là nền tảng của hệ thống AI/ML đáng tin cậy.
-- Hướng đến giải pháp có thể triển khai và vận hành trong thực tế, không chỉ dừng ở prototype.
-
-## Connect
-
-- [GitHub](https://github.com/ngoquangtrai1903-source)
+Project information has not been published in the profile repository yet. Add verified project links here when they are available.
