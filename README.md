@@ -14,4 +14,23 @@ My name is Ngo Quang Trai. I focus on AI/ML, Data Engineering and Full-stack Dev
 
 ## 📌 Featured Projects
 
-Project information has not been published in the profile repository yet. Add verified project links here when they are available.
+<a href="https://github.com/ngoquangtrai1903-source/danang-rental-lakehouse">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ngoquangtrai1903-source&repo=danang-rental-lakehouse" />
+</a>
+<a href="https://github.com/ngoquangtrai1903-source/diabetes-frontend">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ngoquangtrai1903-source&repo=diabetes-frontend" />
+</a>
+
+<a href="https://github.com/ngoquangtrai1903-source/fpt-rag-chatbot-web">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ngoquangtrai1903-source&repo=fpt-rag-chatbot-web" />
+</a>
+<a href="https://github.com/ngoquangtrai1903-source/frontend_rental_analysis">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ngoquangtrai1903-source&repo=frontend_rental_analysis" />
+</a>
+
+<a href="https://github.com/ngoquangtrai1903-source/diabetes-backend">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ngoquangtrai1903-source&repo=diabetes-backend" />
+</a>
+<a href="https://github.com/ngoquangtrai1903-source/fpt-rag-backend">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=ngoquangtrai1903-source&repo=fpt-rag-backend" />
+</a>
