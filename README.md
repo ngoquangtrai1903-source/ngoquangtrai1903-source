@@ -5,9 +5,6 @@ My name is Ngo Quang Trai. I am a student at FPT University Da Nang, focusing on
 [![GitHub](https://i.stack.imgur.com/tskMh.png) GitHub](https://github.com/ngoquangtrai1903-source)
 
 
-
-![Trai's github stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=ngoquangtrai1903-source&show_icons=true&theme=tokyonight&hide=contribs,prs,issues)
-
 <a href="https://github.com/ngoquangtrai1903-source/danang-rental-lakehouse/">
   <!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
   <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=ngoquangtrai1903-source&repo=danang-rental-lakehouse&theme=radical" />
